@@ -18,8 +18,7 @@ Create a project from this Git repository and use these settings:
 | Setting | Value |
 | --- | --- |
 | IRIS init method | `APP:##class(App.Init).run()` |
-| Variable name | `APP_MESSAGE` |
-| Variable value | Any non-empty value |
+| Variable name | "APP_MESSAGE"="Any non-empty value" |
 
 After the project starts, use the application link on its **Project** page in
 [Developer Cloud](https://cloud.sandbox.developer.intersystems.com/). The link
